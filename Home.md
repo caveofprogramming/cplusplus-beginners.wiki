@@ -4,6 +4,8 @@ C+++ libraries are often not easy to get working (C++ is a challenging language!
 
 [Here are some instructions](https://www.caveofprogramming.com/c-for-complete-beginners/setting-up-sdl-windows.html) that might help you if you're using Windows.
 
+On Windows, you may need to add `#define SDL_MAIN_HANDLED` before including SDL.h
+
 On the Mac, you might find [this YouTube video](https://www.youtube.com/embed/EQyAjNMjMkM?ecver=1) helpful. When I created the course, I could not get an approach using the Mac SDL "framework" to work and formed the impression that it was buggy at the time. But as you can see in this video from August 2017, whether it worked before or not (maybe I was just doing something wrong), it works now.
 
 
