@@ -1,3 +1,5 @@
+You can find the source code for C++ for Beginners [here](https://github.com/caveofprogramming/cplusplus-beginners/wiki/C-Plus-Plus-for-Beginners-Tutorial).
+
 The final project in this course uses SDL, a popular cross-platform graphics library.
 
 C+++ libraries are often not easy to get working (C++ is a challenging language!). Configuring SDL for your platform might take some googling and experimentation.
