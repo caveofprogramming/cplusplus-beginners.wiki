@@ -1,4 +1,20 @@
-You can find the source code for C++ for Beginners [here](https://github.com/caveofprogramming/cplusplus-beginners/wiki/C-Plus-Plus-for-Beginners-Tutorial).
+**You can find the source code for C++ for Beginners [here](https://github.com/caveofprogramming/cplusplus-beginners/wiki/C-Plus-Plus-for-Beginners-Tutorial).**
+
+
+***
+
+Note: if you're using Windows and you get a message saying SDLBasic.exe does not exist, first check (in explorer or in Eclipse after right-clicking the project and going to "refresh") that SDLBasic.exe actually does exist. If it does, try this:
+
+* Right click on the project
+* Go to "properties"
+* Expand C/C++ build
+* Click on settings
+* Click on Binary Parsers tab
+* Select PE Windows Parser
+* Click on Move Up until it is at the top
+
+***
+
 
 The final project in this course uses SDL, a popular cross-platform graphics library.
 
