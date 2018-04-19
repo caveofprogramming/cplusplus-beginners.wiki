@@ -28,7 +28,7 @@ The exact method for getting your program working with SDL seems to vary a fair 
 
 Since SDL is a popular graphics library, any error message you encounter in setting it up can be googled (you might want to add in your OS and version, e.g. "Windows 10" to your search keywords) and you'll find suggested solutions for your problem.
 
-[Here are some instructions](https://www.caveofprogramming.com/c-for-complete-beginners/setting-up-sdl-windows.html) that might help you if you're using Windows.
+[Here are some further instructions](https://www.caveofprogramming.com/c-for-complete-beginners/setting-up-sdl-windows.html) that might help you if you're using Windows.
 
 On Windows, you may need to add `#define SDL_MAIN_HANDLED` before including SDL.h, to avoid getting an "undefined reference to WinMain@162" error.
 
