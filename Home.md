@@ -7,7 +7,7 @@
 
 [Here's a link](https://www.wikihow.com/Set-Up-SDL-with-Visual-Studio-2017) on how to set up SDL with Visual Studio 2017.
 
-If you're using Windows and you get a message saying SDLBasic.exe does not exist, first check (in explorer or in Eclipse after right-clicking the project and going to "refresh") that SDLBasic.exe actually does exist. If it does, try this:
+If you're using Windows with Eclipse and you get a message saying SDLBasic.exe does not exist, first check (in explorer or in Eclipse after right-clicking the project and going to "refresh") that SDLBasic.exe actually does exist. If it does, try this:
 
 * Right click on the project
 * Go to "properties"
