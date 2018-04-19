@@ -17,6 +17,12 @@ If you're using Windows with Eclipse and you get a message saying SDLBasic.exe d
 * Select PE Windows Parser
 * Click on Move Up until it is at the top
 
+[Here are some further instructions](https://www.caveofprogramming.com/c-for-complete-beginners/setting-up-sdl-windows.html) that might help you if you're using Windows.
+
+On Windows, you may need to add `#define SDL_MAIN_HANDLED` before including SDL.h, to avoid getting an "undefined reference to WinMain@162" error.
+
+Also, see the note later about dynamic link libraries (.dll files on Windows).
+
 ***
 
 
@@ -27,10 +33,6 @@ C+++ libraries are often not easy to get working (C++ is a challenging language!
 The exact method for getting your program working with SDL seems to vary a fair bit, depending on your OS, the version of your OS, and probably your compiler.
 
 Since SDL is a popular graphics library, any error message you encounter in setting it up can be googled (you might want to add in your OS and version, e.g. "Windows 10" to your search keywords) and you'll find suggested solutions for your problem.
-
-[Here are some further instructions](https://www.caveofprogramming.com/c-for-complete-beginners/setting-up-sdl-windows.html) that might help you if you're using Windows.
-
-On Windows, you may need to add `#define SDL_MAIN_HANDLED` before including SDL.h, to avoid getting an "undefined reference to WinMain@162" error.
 
 On the Mac, you might find [this YouTube video](https://www.youtube.com/embed/EQyAjNMjMkM?ecver=1) helpful. When I created the course, I could not get an approach using the Mac SDL "framework" to work and formed the impression that it was buggy at the time. But as you can see in this video from August 2017, whether it worked before or not (maybe I was just doing something wrong), it works now.
 
