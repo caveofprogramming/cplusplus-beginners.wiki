@@ -7,6 +7,12 @@
 
 [Here's a link](https://www.wikihow.com/Set-Up-SDL-with-Visual-Studio-2017) on how to set up SDL with Visual Studio 2017.
 
+On Windows, you may need to add `#define SDL_MAIN_HANDLED` before including SDL.h, to avoid getting an "undefined reference to WinMain@162" error.
+
+Also, see the note later about dynamic link libraries (.dll files on Windows).
+
+**Windows and Eclipse**
+
 If you're using Windows with Eclipse and you get a message saying SDLBasic.exe does not exist, first check (in explorer or in Eclipse after right-clicking the project and going to "refresh") that SDLBasic.exe actually does exist. If it does, try this:
 
 * Right click on the project
@@ -18,10 +24,6 @@ If you're using Windows with Eclipse and you get a message saying SDLBasic.exe d
 * Click on Move Up until it is at the top
 
 [Here are some further instructions](https://www.caveofprogramming.com/c-for-complete-beginners/setting-up-sdl-windows.html) that might help you if you're using Windows.
-
-On Windows, you may need to add `#define SDL_MAIN_HANDLED` before including SDL.h, to avoid getting an "undefined reference to WinMain@162" error.
-
-Also, see the note later about dynamic link libraries (.dll files on Windows).
 
 ***
 
