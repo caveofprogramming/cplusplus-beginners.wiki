@@ -39,7 +39,7 @@ The exact method for getting your program working with SDL seems to vary a fair 
 
 Since SDL is a popular graphics library, any error message you encounter in setting it up can be googled (you might want to add in your OS and version, e.g. "Windows 10" to your search keywords) and you'll find suggested solutions for your problem.
 
-On the Mac, you might find [this YouTube video](https://www.youtube.com/embed/EQyAjNMjMkM?ecver=1) helpful. When I created the course, I could not get an approach using the Mac SDL "framework" to work and formed the impression that it was buggy at the time. But as you can see in this video from August 2017, whether it worked before or not (maybe I was just doing something wrong), it works now.
+On the **Mac**, you might find [this YouTube video](https://www.youtube.com/embed/EQyAjNMjMkM?ecver=1) helpful. When I created the course, I could not get an approach using the Mac SDL "framework" to work and formed the impression that it was buggy at the time. But as you can see in this video from August 2017, whether it worked before or not (maybe I was just doing something wrong), it works now.
 
 Since OSX is a UNIX/Linux-like system, you should also be able to take the approach I used myself for the course, and just make sure your app can find the SDL headers and links with the correct library.
 
