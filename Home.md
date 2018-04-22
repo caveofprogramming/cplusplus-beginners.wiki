@@ -29,6 +29,7 @@ If you're using Windows with Eclipse and you get a message saying SDLBasic.exe d
 
 ***
 
+General Info About SDL, Other Platforms, and Dynamic Libraries
 
 The final project in this course uses SDL, a popular cross-platform graphics library.
 
