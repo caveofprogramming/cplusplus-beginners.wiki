@@ -5,7 +5,7 @@
 
 ### Notes for Windows Users
 
-[Here's a link](https://www.wikihow.com/Set-Up-SDL-with-Visual-Studio-2017) on how to set up SDL with Visual Studio 2017.
+[Here's a link](https://www.wikihow.com/Set-Up-SDL-with-Visual-Studio-2017) on how to set up SDL with **Visual Studio 2017**.
 
 On Windows, you may need to add `#define SDL_MAIN_HANDLED` before including SDL.h, to avoid getting an "undefined reference to WinMain@162" error.
 
