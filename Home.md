@@ -23,7 +23,7 @@ If you're using Windows with Eclipse and you get a message saying SDLBasic.exe d
 * Select PE Windows Parser
 * Click on Move Up until it is at the top
 
-[Here are some further instructions](https://www.caveofprogramming.com/c-for-complete-beginners/setting-up-sdl-windows.html) that might help you if you're using Windows.
+[Here are some further instructions](https://www.caveofprogramming.com/c-for-complete-beginners/setting-up-sdl-windows.html) that might help you if you're using Windows with Eclipse.
 
 ***
 
