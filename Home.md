@@ -7,6 +7,8 @@
 
 [Here's a link](https://www.wikihow.com/Set-Up-SDL-with-Visual-Studio-2017) on how to set up SDL with **Visual Studio 2017**.
 
+**General Windows Notes**
+
 On Windows, you may need to add `#define SDL_MAIN_HANDLED` before including SDL.h, to avoid getting an "undefined reference to WinMain@162" error.
 
 Also, see the note later about dynamic link libraries (.dll files on Windows).
