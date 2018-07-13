@@ -29,6 +29,22 @@ If you're using Windows with Eclipse and you get a message saying SDLBasic.exe d
 
 ***
 
+### Notes for Linux Users
+
+The following was kindly passed on to us by someone who felt they were likely to prove useful.
+
+For Linux, begin by downloading SDL through the teriminal using either
+
+sudo apt-get install libsdl2-2.0 
+
+or
+
+sudo yum install SDL2 
+
+if you have issues at this step, go to [https://wiki.libsdl.org/Installation#Linux.2FUnix](https://wiki.libsdl.org/Installation#Linux.2FUnix), they give step by step instructions on downloading SDL.
+
+Next, use command line to find it (whereis SDL2 and whereis libSDL2), it generally appears in /usr/include and /usr/lib (include has the includes and lib has the libraries) and follow John to work them with Eclipse.
+
 ### General Info About SDL, Other Platforms, and Dynamic Libraries
 
 The final project in this course uses SDL, a popular cross-platform graphics library.
