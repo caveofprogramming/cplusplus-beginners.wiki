@@ -43,7 +43,7 @@ sudo yum install SDL2
 
 if you have issues at this step, go to [https://wiki.libsdl.org/Installation#Linux.2FUnix](https://wiki.libsdl.org/Installation#Linux.2FUnix), they give step by step instructions on downloading SDL.
 
-Next, use command line to find it (whereis SDL2 and whereis libSDL2), it generally appears in /usr/include and /usr/lib (include has the includes and lib has the libraries) and follow John to work them with Eclipse.
+Next, use command line to find it (`whereis SDL2` and `whereis libSDL2`), it generally appears in /usr/include and /usr/lib (include has the includes and lib has the libraries) and follow John to work them with Eclipse.
 
 ### General Info About SDL, Other Platforms, and Dynamic Libraries
 
